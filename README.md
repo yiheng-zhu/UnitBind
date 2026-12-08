@@ -1,4 +1,4 @@
-# UIFDTB
+# UnitBind
 
 ## A Unified and Interpretable Framework for Drug–Target Binding Prediction
 
@@ -6,7 +6,7 @@
 
 <div align="justify">
 
-UIFDTB is a unified and interpretable deep learning framework for drug–target binding prediction, supporting both drug–target interaction (DTI) classification and drug–target affinity (DTA) regression.
+UnitBind is a unified and interpretable deep learning framework for drug–target binding prediction, supporting both drug–target interaction (DTI) classification and drug–target affinity (DTA) regression.
 
 </div>
 
@@ -14,7 +14,7 @@ UIFDTB is a unified and interpretable deep learning framework for drug–target 
 
 <div align="justify">
 
-The overall architecture of UIFDTB, illustrated below, comprises four main components:
+The overall architecture of UnitBind, illustrated below, comprises four main components:
 
 </div>
 
@@ -32,7 +32,7 @@ The overall architecture of UIFDTB, illustrated below, comprises four main compo
 
 </div>
 
-![Overview of UIFDTB](./Figure1.tif)
+![Overview of UnitBind](./Figure1.tif)
 
 ## 3. Requirements
 
@@ -57,7 +57,7 @@ The current implementation was developed and tested with the following environme
 
 <div align="justify">
 
-The benchmark datasets used in the UIFDTB paper are provided in the `dataset/` directory. These datasets cover both DTI classification and DTA regression tasks under different evaluation settings.
+The benchmark datasets used in the UnitBind paper are provided in the `dataset/` directory. These datasets cover both DTI classification and DTA regression tasks under different evaluation settings.
 
 </div>
 
