@@ -32,7 +32,7 @@ The overall architecture of UnitBind, illustrated below, comprises four main com
 
 </div>
 
-![Overview of UnitBind](./Figure1.tif)
+![Overview of UnitBind](./figures/Figure1.tif)
 
 ## 3. Requirements
 
